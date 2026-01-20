@@ -1,0 +1,50 @@
+
+
+version: '3.4'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver_db
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=SqlStrongPassword123!
+    ports:
+      - "1433:1433"
+
+  auth.microservice:
+    image: ${DOCKER_REGISTRY-}authmicroservice
+    build:
+      context: .
+      dockerfile: Auth.Microservice/Dockerfile
+    ports:
+      - "7000:7000"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:7000
+      - ConnectionStrings__sqlConection=Server=sqlserver;Database=AuthMicroservicio;User Id=sa;Password=SqlStrongPassword123!;TrustServerCertificate=True;
+      - JWT_SECRET_KEY=Y7s#8Df$9jL!aPz@3QwRt2XvU6mB#1Kp
+    depends_on:
+      - sqlserver
+
+  business.microservice:
+    image: ${DOCKER_REGISTRY-}businessmicroservice
+    build:
+      context: .
+      dockerfile: Business.Microservice/Dockerfile
+    ports:
+      - "7001:7166"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:7166
+      - JWT_SECRET_KEY=Y7s#8Df$9jL!aPz@3QwRt2XvU6mB#1Kp
+      - ConnectionStrings__sqlConection=Server=sqlserver;Database=AuthMicroservicio;User Id=sa;Password=SqlStrongPassword123!;TrustServerCertificate=True;
+    depends_on:
+      - sqlserver
+
+
+
+
+
+
+

@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="Auth.Microservice.Tests/Auth.Microservice.Tests.csproj" Id="654bafa7-145b-426a-8a07-94096bf5288e" />
+  <Project Path="Auth.Microservice/Auth.Microservice.csproj" />
+  <Project Path="Business.Microservice.Tests/Business.Microservice.Tests.csproj" Id="9fa6d5ce-a318-4845-9e9e-3da8ce1f7da7" />
+  <Project Path="Business.Microservice/Business.Microservice.csproj" />
+  <Project Path="CriticalBusinessFlowTests/CriticalBusinessFlowTests.csproj" Id="2377db80-5bc2-4d5f-8a85-e962d0005357" />
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="Microservices.Integration.Test/Microservices.Integration.Test.csproj" Id="2f33bf05-f09b-4567-8da2-62509f5518cd" />
+</Solution>

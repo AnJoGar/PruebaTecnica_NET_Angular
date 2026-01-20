@@ -1,0 +1,1274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\implementacion\\estadisticasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\implementacion\\estadisticasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\repositorios\\implementacion\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\repositorios\\implementacion\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\modelos\\microservicioauthdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\modelos\\microservicioauthdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\detallepedidocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\detallepedidocreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\detallepedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\detallepedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\pedidocreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\pedidocreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\interfaces\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\interfaces\\iclienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\clientecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\clientecreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\clientedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{81DDED9D-158B-E303-5F62-77A2896D2A5A}|docker-compose.dcproj|solutionrelative:docker-compose.dcproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\estadisticasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\estadisticasdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\estadisticapormesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\estadisticapormesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\estadisticapordiadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\estadisticapordiadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\repositorios\\implementacion\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\repositorios\\implementacion\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\utilidades\\automapperperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\utilidades\\automapperperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\utilidades\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\utilidades\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\modelos\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\modelos\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\modelos\\menurol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\modelos\\menurol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\dto\\menudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\dto\\menudto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Migrations\\20260120053435_menuRol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Auth.Microservice\\Migrations\\20260120053435_menuRol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\dto\\sesiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\dto\\sesiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\dto\\usuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\dto\\roldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\dto\\roldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\controllers\\rolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\controllers\\rolcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\implementacion\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\implementacion\\pedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FA6D5CE-A318-4845-9E9E-3DA8CE1F7DA7}|Business.Microservice.Tests\\Business.Microservice.Tests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice.tests\\business.microservice.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9FA6D5CE-A318-4845-9E9E-3DA8CE1F7DA7}|Business.Microservice.Tests\\Business.Microservice.Tests.csproj|solutionrelative:business.microservice.tests\\business.microservice.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F33BF05-F09B-4567-8DA2-62509F5518CD}|Microservices.Integration.Test\\Microservices.Integration.Test.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\microservices.integration.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F33BF05-F09B-4567-8DA2-62509F5518CD}|Microservices.Integration.Test\\Microservices.Integration.Test.csproj|solutionrelative:microservices.integration.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice.tests\\autenticaciontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|solutionrelative:auth.microservice.tests\\autenticaciontest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice.tests\\pedidoservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|solutionrelative:auth.microservice.tests\\pedidoservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FA6D5CE-A318-4845-9E9E-3DA8CE1F7DA7}|Business.Microservice.Tests\\Business.Microservice.Tests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice.tests\\clienteservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FA6D5CE-A318-4845-9E9E-3DA8CE1F7DA7}|Business.Microservice.Tests\\Business.Microservice.Tests.csproj|solutionrelative:business.microservice.tests\\clienteservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|solutionrelative:auth.microservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\modelos\\businessdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\modelos\\businessdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FA6D5CE-A318-4845-9E9E-3DA8CE1F7DA7}|Business.Microservice.Tests\\Business.Microservice.Tests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FA6D5CE-A318-4845-9E9E-3DA8CE1F7DA7}|Business.Microservice.Tests\\Business.Microservice.Tests.csproj|solutionrelative:business.microservice.tests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2377DB80-5BC2-4D5F-8A85-E962D0005357}|CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\criticalbusinessflowtests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2377DB80-5BC2-4D5F-8A85-E962D0005357}|CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj|solutionrelative:criticalbusinessflowtests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice.tests\\auth.microservice.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{654BAFA7-145B-426A-8A07-94096BF5288E}|Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj|solutionrelative:auth.microservice.tests\\auth.microservice.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F33BF05-F09B-4567-8DA2-62509F5518CD}|Microservices.Integration.Test\\Microservices.Integration.Test.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\microservices.integration.test\\microservices.integration.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2F33BF05-F09B-4567-8DA2-62509F5518CD}|Microservices.Integration.Test\\Microservices.Integration.Test.csproj|solutionrelative:microservices.integration.test\\microservices.integration.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2377DB80-5BC2-4D5F-8A85-E962D0005357}|CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\criticalbusinessflowtests\\criticalbusinessflowtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2377DB80-5BC2-4D5F-8A85-E962D0005357}|CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj|solutionrelative:criticalbusinessflowtests\\criticalbusinessflowtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\auth.microservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\auth.microservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\business.microservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\business.microservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\dto\\pedidofiltrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\dto\\pedidofiltrodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\utilidades\\automapperperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\utilidades\\automapperperfil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\implementacion\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\implementacion\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\interfaces\\iestadisticasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\interfaces\\iestadisticasservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\interfaces\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\interfaces\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\utilidades\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\utilidades\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\interfaces\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\interfaces\\ipedidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\respositorios\\contrato\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\respositorios\\contrato\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\repositorios\\interfaces\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\repositorios\\interfaces\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\modelos\\estadopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\modelos\\estadopedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\modelos\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\modelos\\detallepedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\modelos\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\modelos\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\modelos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\modelos\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\repositorios\\implementacion\\rolrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\repositorios\\implementacion\\rolrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\repositorios\\interfaces\\imenurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\repositorios\\interfaces\\imenurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\controllers\\emailvalidationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\controllers\\emailvalidationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\repositorios\\implementacion\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\repositorios\\implementacion\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\modelos\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\modelos\\verificationcode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\repositorios\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\repositorios\\interfaces\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\auth.microservice\\dto\\verificardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9F45BF7-966B-D67E-106E-003FFE05EEE8}|Auth.Microservice\\Auth.Microservice.csproj|solutionrelative:auth.microservice\\dto\\verificardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|c:\\users\\andjo\\3d objects\\integrity\\gestionpedidossolution\\business.microservice\\migrations\\20260119221346_micro2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AC226CD-FFC7-1850-83CF-11828AFF796E}|Business.Microservice\\Business.Microservice.csproj|solutionrelative:business.microservice\\migrations\\20260119221346_micro2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Microservices.Integration.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Microservices.Integration.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Microservices.Integration.Test\\UnitTest1.cs",
+              "RelativeToolTip": "Microservices.Integration.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwE8AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T23:42:10.479Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Auth.Microservice\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAmwG4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:08:38.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MicroservicioAuthDBcontext.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\MicroservicioAuthDBcontext.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Modelos\\MicroservicioAuthDBcontext.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\MicroservicioAuthDBcontext.cs",
+              "RelativeToolTip": "Auth.Microservice\\Modelos\\MicroservicioAuthDBcontext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA4wCEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:18:56.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Repositorios\\Implementacion\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\UsuarioRepository.cs",
+              "RelativeToolTip": "Auth.Microservice\\Repositorios\\Implementacion\\UsuarioRepository.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAcwI4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:44:43.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EstadisticasService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Implementacion\\EstadisticasService.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Implementacion\\EstadisticasService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Implementacion\\EstadisticasService.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Implementacion\\EstadisticasService.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAwwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T21:29:58.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "Business.Microservice\\Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwE0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T21:40:11.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "Business.Microservice\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T21:41:22.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DetallePedidoCreateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\DetallePedidoCreateDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\DetallePedidoCreateDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\DetallePedidoCreateDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\DetallePedidoCreateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:14:59.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DetallePedidoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\DetallePedidoDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\DetallePedidoDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\DetallePedidoDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\DetallePedidoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:14:37.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PedidoCreateUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\PedidoCreateUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\PedidoCreateUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\PedidoCreateUpdateDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\PedidoCreateUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:14:05.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PedidoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\PedidoDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\PedidoDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\PedidoDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\PedidoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:13:46.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\IClienteService.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Interfaces\\IClienteService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\IClienteService.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Interfaces\\IClienteService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:27:03.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClienteCreateUpdateDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\ClienteCreateUpdateDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\ClienteCreateUpdateDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\ClienteCreateUpdateDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\ClienteCreateUpdateDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:13:15.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClienteDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\ClienteDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\ClienteDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\ClienteDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\ClienteDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:08:35.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Program.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Program.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Program.cs",
+              "RelativeToolTip": "Auth.Microservice\\Program.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAAAAAMoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T21:18:38.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Dockerfile",
+              "RelativeDocumentMoniker": "Business.Microservice\\Dockerfile",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Dockerfile",
+              "RelativeToolTip": "Business.Microservice\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-20T07:33:57.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Dockerfile",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Dockerfile",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Dockerfile",
+              "RelativeToolTip": "Auth.Microservice\\Dockerfile",
+              "ViewState": "AgIAABsAAAAAAAAAAAAIwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-20T07:33:13.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-01-20T07:33:07.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "docker-compose",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\docker-compose.dcproj",
+              "RelativeDocumentMoniker": "docker-compose.dcproj",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\docker-compose.dcproj",
+              "RelativeToolTip": "docker-compose.dcproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-01-20T07:32:56.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EstadisticasDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\EstadisticasDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\EstadisticasDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\EstadisticasDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\EstadisticasDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:16:15.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EstadisticaPorMesDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\EstadisticaPorMesDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\EstadisticaPorMesDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\EstadisticaPorMesDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\EstadisticaPorMesDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:17:17.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EstadisticaPorDiaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\EstadisticaPorDiaDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\EstadisticaPorDiaDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\EstadisticaPorDiaDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\EstadisticaPorDiaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:16:42.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Business.Microservice\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T21:42:27.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MenuRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\MenuRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Repositorios\\Implementacion\\MenuRepository.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\MenuRepository.cs",
+              "RelativeToolTip": "Auth.Microservice\\Repositorios\\Implementacion\\MenuRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:18:15.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AutoMapperPerfil.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "RelativeToolTip": "Auth.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T18:35:06.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Utilidades\\Response.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Utilidades\\Response.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Utilidades\\Response.cs",
+              "RelativeToolTip": "Auth.Microservice\\Utilidades\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T18:35:04.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Controllers\\MenuController.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "Auth.Microservice\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:07:06.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\Menu.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Modelos\\Menu.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\Menu.cs",
+              "RelativeToolTip": "Auth.Microservice\\Modelos\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T05:43:00.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "MenuRol.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\MenuRol.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Modelos\\MenuRol.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\MenuRol.cs",
+              "RelativeToolTip": "Auth.Microservice\\Modelos\\MenuRol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T05:43:03.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "MenuDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\MenuDTO.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\DTO\\MenuDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\MenuDTO.cs",
+              "RelativeToolTip": "Auth.Microservice\\DTO\\MenuDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T05:43:18.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260120053435_menuRol.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Migrations\\20260120053435_menuRol.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Migrations\\20260120053435_menuRol.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Migrations\\20260120053435_menuRol.cs",
+              "RelativeToolTip": "Auth.Microservice\\Migrations\\20260120053435_menuRol.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T05:34:36.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SesionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\SesionDTO.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\DTO\\SesionDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\SesionDTO.cs",
+              "RelativeToolTip": "Auth.Microservice\\DTO\\SesionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:43:36.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\UsuarioDTO.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\DTO\\UsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\UsuarioDTO.cs",
+              "RelativeToolTip": "Auth.Microservice\\DTO\\UsuarioDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T01:14:51.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "Auth.Microservice\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T04:43:27.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RolController.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\RolController.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Controllers\\RolController.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\RolController.cs",
+              "RelativeToolTip": "Auth.Microservice\\Controllers\\RolController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:07:47.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RolDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\RolDTO.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\DTO\\RolDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\RolDTO.cs",
+              "RelativeToolTip": "Auth.Microservice\\DTO\\RolDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T23:23:28.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Implementacion\\PedidoService.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Implementacion\\PedidoService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Implementacion\\PedidoService.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Implementacion\\PedidoService.cs",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAqwKcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:55:40.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Program.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Program.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Program.cs",
+              "RelativeToolTip": "Business.Microservice\\Program.cs",
+              "ViewState": "AgIAAOcAAAAAAAAAAAAAAOcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T21:07:48.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Business.Microservice.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice.Tests\\Business.Microservice.Tests.csproj",
+              "RelativeDocumentMoniker": "Business.Microservice.Tests\\Business.Microservice.Tests.csproj",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice.Tests\\Business.Microservice.Tests.csproj",
+              "RelativeToolTip": "Business.Microservice.Tests\\Business.Microservice.Tests.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T23:04:00.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Microsoft.VisualStudio.Docker.Compose.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Sdks\\Microsoft.Docker.Sdk\\build\\Microsoft.VisualStudio.Docker.Compose.targets",
+              "ViewState": "AgIAALwAAAAAAAAAAAD4v8kAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-01-20T03:09:38.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\appsettings.json",
+              "RelativeDocumentMoniker": "Business.Microservice\\appsettings.json",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\appsettings.json",
+              "RelativeToolTip": "Business.Microservice\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T21:47:30.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AutenticacionTest.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\AutenticacionTest.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice.Tests\\AutenticacionTest.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\AutenticacionTest.cs",
+              "RelativeToolTip": "Auth.Microservice.Tests\\AutenticacionTest.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA8wEAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T23:13:43.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ClienteServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice.Tests\\ClienteServiceTests.cs",
+              "RelativeDocumentMoniker": "Business.Microservice.Tests\\ClienteServiceTests.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice.Tests\\ClienteServiceTests.cs",
+              "RelativeToolTip": "Business.Microservice.Tests\\ClienteServiceTests.cs",
+              "ViewState": "AgIAAN8AAAAAAAAAAAAQwNYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T23:25:23.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PedidoServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\PedidoServiceTests.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice.Tests\\PedidoServiceTests.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\PedidoServiceTests.cs",
+              "RelativeToolTip": "Auth.Microservice.Tests\\PedidoServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T23:02:29.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\appsettings.json",
+              "RelativeDocumentMoniker": "Auth.Microservice\\appsettings.json",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\appsettings.json",
+              "RelativeToolTip": "Auth.Microservice\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-19T21:47:38.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Auth.Microservice.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T22:56:53.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BusinessDBcontext.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\BusinessDBcontext.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Modelos\\BusinessDBcontext.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\BusinessDBcontext.cs",
+              "RelativeToolTip": "Business.Microservice\\Modelos\\BusinessDBcontext.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:18:45.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice.Tests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Business.Microservice.Tests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice.Tests\\UnitTest1.cs",
+              "RelativeToolTip": "Business.Microservice.Tests\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T22:56:08.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\CriticalBusinessFlowTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "CriticalBusinessFlowTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\CriticalBusinessFlowTests\\UnitTest1.cs",
+              "RelativeToolTip": "CriticalBusinessFlowTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T00:26:37.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Auth.Microservice.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj",
+              "RelativeDocumentMoniker": "Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj",
+              "RelativeToolTip": "Auth.Microservice.Tests\\Auth.Microservice.Tests.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T23:15:43.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Microservices.Integration.Test.csproj",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Microservices.Integration.Test\\Microservices.Integration.Test.csproj",
+              "RelativeDocumentMoniker": "Microservices.Integration.Test\\Microservices.Integration.Test.csproj",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Microservices.Integration.Test\\Microservices.Integration.Test.csproj",
+              "RelativeToolTip": "Microservices.Integration.Test\\Microservices.Integration.Test.csproj",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T23:45:03.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "CriticalBusinessFlowTests.csproj",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj",
+              "RelativeDocumentMoniker": "CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj",
+              "RelativeToolTip": "CriticalBusinessFlowTests\\CriticalBusinessFlowTests.csproj",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T00:27:09.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Auth.Microservice.csproj",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Auth.Microservice.csproj",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Auth.Microservice.csproj",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Auth.Microservice.csproj",
+              "RelativeToolTip": "Auth.Microservice\\Auth.Microservice.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T19:40:14.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Business.Microservice.csproj",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Business.Microservice.csproj",
+              "RelativeDocumentMoniker": "Business.Microservice\\Business.Microservice.csproj",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Business.Microservice.csproj",
+              "RelativeToolTip": "Business.Microservice\\Business.Microservice.csproj",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-19T20:01:12.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "20260119221346_Micro2.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Migrations\\20260119221346_Micro2.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Migrations\\20260119221346_Micro2.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Migrations\\20260119221346_Micro2.cs",
+              "RelativeToolTip": "Business.Microservice\\Migrations\\20260119221346_Micro2.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T22:13:47.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Response.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Utilidades\\Response.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Utilidades\\Response.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Utilidades\\Response.cs",
+              "RelativeToolTip": "Business.Microservice\\Utilidades\\Response.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T21:21:19.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Implementacion\\ClienteService.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Implementacion\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Implementacion\\ClienteService.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Implementacion\\ClienteService.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:35:12.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IEstadisticasService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\IEstadisticasService.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Interfaces\\IEstadisticasService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\IEstadisticasService.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Interfaces\\IEstadisticasService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:31:31.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IPedidoService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\IPedidoService.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Interfaces\\IPedidoService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\IPedidoService.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Interfaces\\IPedidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:30:21.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Interfaces\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Interfaces\\GenericRepository.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Interfaces\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:24:06.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Contrato\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Respositorios\\Contrato\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Respositorios\\Contrato\\IGenericRepository.cs",
+              "RelativeToolTip": "Business.Microservice\\Respositorios\\Contrato\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:23:54.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "AutoMapperPerfil.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "RelativeToolTip": "Business.Microservice\\Utilidades\\AutoMapperPerfil.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:18:16.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PedidoFiltroDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\PedidoFiltroDTO.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\DTO\\PedidoFiltroDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\DTO\\PedidoFiltroDTO.cs",
+              "RelativeToolTip": "Business.Microservice\\DTO\\PedidoFiltroDTO.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:15:43.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "EstadoPedido.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\EstadoPedido.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Modelos\\EstadoPedido.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\EstadoPedido.cs",
+              "RelativeToolTip": "Business.Microservice\\Modelos\\EstadoPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:07:39.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "DetallePedido.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\DetallePedido.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Modelos\\DetallePedido.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\DetallePedido.cs",
+              "RelativeToolTip": "Business.Microservice\\Modelos\\DetallePedido.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:07:12.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\Pedido.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Modelos\\Pedido.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\Pedido.cs",
+              "RelativeToolTip": "Business.Microservice\\Modelos\\Pedido.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwBkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:06:35.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\Cliente.cs",
+              "RelativeDocumentMoniker": "Business.Microservice\\Modelos\\Cliente.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Business.Microservice\\Modelos\\Cliente.cs",
+              "RelativeToolTip": "Business.Microservice\\Modelos\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T20:05:59.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "RolRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\RolRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Repositorios\\Implementacion\\RolRepository.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\RolRepository.cs",
+              "RelativeToolTip": "Auth.Microservice\\Repositorios\\Implementacion\\RolRepository.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowAMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:23:54.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "EmailValidationController.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\EmailValidationController.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Controllers\\EmailValidationController.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Controllers\\EmailValidationController.cs",
+              "RelativeToolTip": "Auth.Microservice\\Controllers\\EmailValidationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:17:27.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\EmailService.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Repositorios\\Implementacion\\EmailService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Implementacion\\EmailService.cs",
+              "RelativeToolTip": "Auth.Microservice\\Repositorios\\Implementacion\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T19:16:49.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "VerificationCode.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\VerificationCode.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Modelos\\VerificationCode.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Modelos\\VerificationCode.cs",
+              "RelativeToolTip": "Auth.Microservice\\Modelos\\VerificationCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T18:31:04.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Interfaces\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Repositorios\\Interfaces\\GenericRepository.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Interfaces\\GenericRepository.cs",
+              "RelativeToolTip": "Auth.Microservice\\Repositorios\\Interfaces\\GenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T18:06:08.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IMenuRepository.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Interfaces\\IMenuRepository.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Repositorios\\Interfaces\\IMenuRepository.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Interfaces\\IMenuRepository.cs",
+              "RelativeToolTip": "Auth.Microservice\\Repositorios\\Interfaces\\IMenuRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T18:05:36.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Interfaces\\IEmailService.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\Repositorios\\Interfaces\\IEmailService.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\Repositorios\\Interfaces\\IEmailService.cs",
+              "RelativeToolTip": "Auth.Microservice\\Repositorios\\Interfaces\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T18:05:29.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "VerificarDTO.cs",
+              "DocumentMoniker": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\VerificarDTO.cs",
+              "RelativeDocumentMoniker": "Auth.Microservice\\DTO\\VerificarDTO.cs",
+              "ToolTip": "C:\\Users\\andjo\\3D Objects\\integrity\\GestionPedidosSolution\\Auth.Microservice\\DTO\\VerificarDTO.cs",
+              "RelativeToolTip": "Auth.Microservice\\DTO\\VerificarDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T17:52:54.847Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
